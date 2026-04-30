@@ -126,6 +126,8 @@ Open your browser at `http://localhost:7860`.
 8. Your app URL will look like:
    - `https://huggingface.co/spaces/YOUR_USERNAME/ai-operations-assistant`
 
+   ACTUAL URL: https://huggingface.co/spaces/naresh22255/RestaurantAnalysis
+
 ---
 
 ## 📤 Push to GitHub (Beginner Friendly)
